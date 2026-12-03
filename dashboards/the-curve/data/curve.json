@@ -1,10 +1,10 @@
 {
   "_comment": "US Treasury yield curve. Term structure from FRED (DGS1MO..DGS30); the 2s10s spread from T10Y2Y; recession_prob from the NY Fed yield-curve model. Curated baseline (Jun 2026), refreshed best-effort daily by fetch.py.",
-  "_last_updated": "2026-12-02",
+  "_last_updated": "2026-12-03",
   "current_label": "Jun 2026",
   "recession_prob": 0.31,
-  "ten_year": 4.93,
-  "spread_2s10s_current": 0.19,
+  "ten_year": 5.06,
+  "spread_2s10s_current": 0.21,
   "term_structure": {
     "labels": [
       "1M",
@@ -20,17 +20,17 @@
       "30Y"
     ],
     "now": [
-      4.28,
+      4.3,
       4.32,
-      4.5,
-      4.64,
-      4.74,
-      4.74,
-      4.76,
-      4.83,
-      4.93,
-      5.35,
-      5.31
+      4.52,
+      4.69,
+      4.84,
+      4.85,
+      4.89,
+      4.96,
+      5.06,
+      5.46,
+      5.41
     ],
     "inverted_2023": [
       5.3,
@@ -48,10 +48,6 @@
   },
   "spread_2s10s": {
     "series": [
-      {
-        "t": "2024-12",
-        "v": 0.33
-      },
       {
         "t": "2025-01",
         "v": 0.36
@@ -143,6 +139,10 @@
       {
         "t": "2026-11",
         "v": 0.19
+      },
+      {
+        "t": "2026-12",
+        "v": 0.21
       }
     ]
   }

@@ -1,18 +1,14 @@
 {
   "_comment": "10-Year minus 3-Month Treasury spread (FRED 'T10Y3M'), percentage points. Negative = inverted = classic recession signal. recession_prob from the NY Fed yield-curve model (newyorkfed.org). Refreshed live by fetch.py in CI.",
-  "_last_updated": "2026-12-02",
+  "_last_updated": "2026-12-03",
   "unit": "percentage_points",
   "recession_prob": 0.31,
   "current": {
-    "value": 0.61,
-    "date": "2026-11",
-    "label": "Nov 2026"
+    "value": 0.74,
+    "date": "2026-12",
+    "label": "Dec 2026"
   },
   "series": [
-    {
-      "t": "2024-12",
-      "v": 0.21
-    },
     {
       "t": "2025-01",
       "v": 0.27
@@ -104,6 +100,10 @@
     {
       "t": "2026-11",
       "v": 0.61
+    },
+    {
+      "t": "2026-12",
+      "v": 0.74
     }
   ]
 }

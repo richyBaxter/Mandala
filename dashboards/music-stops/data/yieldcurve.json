@@ -4,7 +4,7 @@
   "unit": "percentage_points",
   "recession_prob": 0.31,
   "current": {
-    "value": 0.45,
+    "value": 0.51,
     "date": "2026-12",
     "label": "Dec 2026"
   },
@@ -103,7 +103,7 @@
     },
     {
       "t": "2026-12",
-      "v": 0.45
+      "v": 0.51
     }
   ]
 }
